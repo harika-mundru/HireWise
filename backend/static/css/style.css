@@ -1,0 +1,152 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f8f9fa;
+    color:#333;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+    position:sticky;
+    top:0;
+    background:#fff;
+    z-index:1000;
+}
+
+.logo a{
+    text-decoration:none;
+    font-size:28px;
+    font-weight:bold;
+    color:#2563eb;
+}
+
+.nav{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+.nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+.hero-section{
+    padding:80px 0;
+}
+
+.hero-info{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    justify-content:space-between;
+    gap:30px;
+}
+
+.hero-content{
+    flex:1;
+}
+
+.hero-content h1{
+    font-size:48px;
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:18px;
+    line-height:1.6;
+}
+
+.img-show img,
+.HireWise-img img,
+.image-col img{
+    width:100%;
+    max-width:500px;
+    border-radius:10px;
+}
+
+.section{
+    padding:60px 0;
+}
+
+.row{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.text,
+.text-col{
+    flex:1;
+}
+
+.features-title,
+.section-title,
+.work-title{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.box-content{
+    flex:1;
+    min-width:250px;
+}
+
+.box-inner{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.contact-item{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+.form-control{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 24px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.button:hover{
+    background:#1d4ed8;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
